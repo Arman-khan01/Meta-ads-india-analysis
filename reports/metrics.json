@@ -1,0 +1,228 @@
+{
+  "n_ads_modelled": 7550,
+  "n_pages": 1805,
+  "n_ads_dominant_excluded": 1565,
+  "dominant_advertisers": {
+    "Hasib Khan": {
+      "ads": 1565,
+      "share_of_ads": 0.172
+    }
+  },
+  "impressions_model": {
+    "baseline: spend only (linear)": {
+      "r2": 0.589,
+      "mae_log10": 0.424,
+      "typical_error_factor": 2.65
+    },
+    "ridge (all features)": {
+      "r2": 0.662,
+      "mae_log10": 0.375,
+      "typical_error_factor": 2.37
+    },
+    "random forest": {
+      "r2": 0.701,
+      "mae_log10": 0.344,
+      "typical_error_factor": 2.21
+    },
+    "hist. gradient boosting": {
+      "r2": 0.717,
+      "mae_log10": 0.332,
+      "typical_error_factor": 2.15
+    }
+  },
+  "sensitivity_impressions_with_dominant": {
+    "baseline: spend only (linear)": {
+      "r2": 0.604,
+      "mae_log10": 0.397,
+      "typical_error_factor": 2.5
+    },
+    "ridge (all features)": {
+      "r2": 0.661,
+      "mae_log10": 0.353,
+      "typical_error_factor": 2.25
+    },
+    "random forest": {
+      "r2": 0.718,
+      "mae_log10": 0.321,
+      "typical_error_factor": 2.09
+    },
+    "hist. gradient boosting": {
+      "r2": 0.739,
+      "mae_log10": 0.302,
+      "typical_error_factor": 2.0
+    }
+  },
+  "cpm_model": {
+    "ridge (all features)": {
+      "r2": 0.172,
+      "mae_log10": 0.375,
+      "typical_error_factor": 2.37
+    },
+    "random forest": {
+      "r2": 0.346,
+      "mae_log10": 0.324,
+      "typical_error_factor": 2.11
+    },
+    "hist. gradient boosting": {
+      "r2": 0.341,
+      "mae_log10": 0.324,
+      "typical_error_factor": 2.11
+    },
+    "baseline: advertiser-type median": {
+      "r2": -0.025,
+      "mae_log10": 0.425,
+      "typical_error_factor": 2.66
+    }
+  },
+  "best_impressions_model": "hist. gradient boosting",
+  "stats": {
+    "spearman_spend_vs_impressions": 0.779,
+    "kruskal_cpm_by_type_p": 1.352808131371781e-43,
+    "kruskal_H": 210.9
+  },
+  "cpm_percentiles_inr": {
+    "0.05": 2.3,
+    "0.25": 8.2,
+    "0.5": 17.6,
+    "0.75": 42.2,
+    "0.95": 99.7
+  },
+  "median_cpm_by_type": {
+    "business": 33.0,
+    "education": 15.5,
+    "government": 27.2,
+    "individual_or_other": 19.9,
+    "media": 12.0,
+    "politician_party": 14.7
+  },
+  "median_cpm_dominant_vs_rest": {
+    "dominant": 28.9,
+    "rest": 17.6
+  },
+  "performance_counts": {
+    "as expected": 7131,
+    "over-performer": 214,
+    "under-performer": 205
+  },
+  "topics": {
+    "0": {
+      "n_ads": 220,
+      "top_terms": [
+        "margin",
+        "victory",
+        "nlearn",
+        "highest",
+        "winning",
+        "achieve",
+        "political",
+        "tools"
+      ]
+    },
+    "1": {
+      "n_ads": 1940,
+      "top_terms": [
+        "\u0938\u092d",
+        "\u0906\u092d",
+        "\u0930\u0915",
+        "\u092c\u0939",
+        "live",
+        "\u092a\u0930",
+        "\u092a\u0924",
+        "hisar"
+      ]
+    },
+    "2": {
+      "n_ads": 187,
+      "top_terms": [
+        "community",
+        "respectful",
+        "navigate",
+        "nget",
+        "helps",
+        "thrive",
+        "want",
+        "below"
+      ]
+    },
+    "3": {
+      "n_ads": 2708,
+      "top_terms": [
+        "the",
+        "and",
+        "of",
+        "to",
+        "in",
+        "is",
+        "india",
+        "for"
+      ]
+    },
+    "4": {
+      "n_ads": 81,
+      "top_terms": [
+        "disabled",
+        "account",
+        "page",
+        "ad",
+        "later",
+        "run",
+        "following",
+        "advertising"
+      ]
+    },
+    "5": {
+      "n_ads": 85,
+      "top_terms": [
+        "highway",
+        "experts",
+        "road",
+        "industry",
+        "\ud835\uddd5\ud835\uddf6\ud835\uddf4\ud835\uddf4\ud835\uddf2\ud835\ude00\ud835\ude01",
+        "\ud835\uddd4\ud835\ude00\ud835\uddf6\ud835\uddee",
+        "10000",
+        "\ud835\udde5\ud835\uddfc\ud835\uddee\ud835\uddf1\ud835\ude00"
+      ]
+    },
+    "6": {
+      "n_ads": 1762,
+      "top_terms": [
+        "\u0914\u0930",
+        "\u092a\u0930",
+        "\u0915\u0930",
+        "\u0930\u0924",
+        "\u0938\u092e",
+        "\u0930\u0939",
+        "\u092f\u0915",
+        "\u0906\u091c"
+      ]
+    },
+    "7": {
+      "n_ads": 128,
+      "top_terms": [
+        "u200b",
+        "us",
+        "et",
+        "business",
+        "com",
+        "scriptingatomorrow",
+        "global",
+        "tinyurl"
+      ]
+    }
+  },
+  "small_budget": {
+    "ads_le_1000": 6162,
+    "reach_ge_100k": 404,
+    "reach_ge_500k": 10
+  },
+  "top_drivers": {
+    "log_spend": 0.53,
+    "age_18-24": 0.076,
+    "female_share": 0.072,
+    "age_25-34": 0.053,
+    "age_65+": 0.029,
+    "n_hashtags": 0.026,
+    "duration_days": 0.022,
+    "text_len": 0.021
+  }
+}
