@@ -1,8 +1,12 @@
 # India Meta Political & Issue Ads: Spend vs Reach
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://meta-ads-india-analysis.streamlit.app)
+
 End-to-end data science project on advertising in Meta's **political and issue ads** category in India: data collection via the Meta Ad Library API, cleaning, EDA, statistical testing, ML models, over/under-performer detection and a Streamlit dashboard.
 
-**Live app:** _add your Streamlit Community Cloud link here_
+**Live app:** https://meta-ads-india-analysis.streamlit.app (free tier, so it may take ~30 seconds to wake up)
+
+**Headline result:** spend explains most of reach (Spearman 0.78), yet 404 ads with spend of ₹1,000 or less still reached 100k+ impressions.
 
 ## Question
 How does an advertiser's spend relate to the reach it gets, and which ads get far more (or far less) reach than their budget predicts?
@@ -45,9 +49,9 @@ pip install -r requirements.txt
 python src/clean.py && python src/model.py
 streamlit run app.py
 ```
-To re-pull data: copy `.env.example` to `.env`, add your token, then `python src/extract_ads.py --terms bjp congress election`.
+To re-pull data: copy `.env.example` to `.env`, add your token, then `python src/extract_ads.py --terms bjp congress election`. `.env` is git-ignored, so never commit your token.
 
 ## Deploy
-Push to GitHub → share.streamlit.io → New app → select repo and `app.py`.
+Hosted on Streamlit Community Cloud (repo → `app.py`). To host your own copy: fork, then share.streamlit.io → New app → select `app.py`.
 
 MIT License. Author: Arman Khan, LPU.
